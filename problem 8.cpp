@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+class MyError {};
+int main() {
+    int x;
+    cin >> x;
+    try {
+        if (x % 2 == 1 || x % 2 == -1) {
+            throw MyError();}
+        cout << "Even";}
+    catch (MyError&) {
+        cout << "Odd";}
+    return 0;
+}
